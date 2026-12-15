@@ -15,6 +15,7 @@ dampens direction and pulls the print toward the strike.
 """
 
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -30,6 +31,12 @@ def main() -> int:
     assert LINE.strip(), "entry line must not be blank"
     assert "\n" not in LINE and "\r" not in LINE, "entry must be a single line"
     assert 1 <= len(LINE) <= 160, f"entry must be 1-160 chars, got {len(LINE)}"
+    # The brief asks for one exact, checkable price: exactly one dollar
+    # figure, and no other numeric token that could read as a second call.
+    prices = re.findall(r"\$[\d,]+(?:\.\d+)?", LINE)
+    assert prices == ["$44,850"], f"entry must carry one exact price, got {prices}"
+    numbers = re.findall(r"\d[\d,]*(?:\.\d+)?", LINE)
+    assert numbers == ["44,850"], f"entry must carry one number, got {numbers}"
 
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)

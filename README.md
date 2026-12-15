@@ -34,3 +34,22 @@ MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 - **A mechanism a trader can picture:** dealers selling rallies and buying dips to stay hedged into settlement — positioning flows, stated in plain English.
 - **Signal over hype:** no shilling, no promised gains, no hedging in two directions — one price, one reason, one idea.
 - **Grounded in the Dec 15 tape:** BTC near $45,100 after a down day, Dec 5's $43,776 close as the sell-off low, the dollar index above 106, and Strategy's 500 BTC bought Dec 7–13 near $47,590 overhead. The pin sits between spot and the low, where expiry gravity is strongest.
+
+## How the line won
+
+Ten candidate calls were drafted and compared pairwise on concreteness, checkability, and signal:
+
+| Candidate | Price | Reason | Verdict |
+|---|---|---|---|
+| Expiry pin | $44,850 | Monthly expiry pinning; dealers sell rallies, buy dips into settlement | **Winner** — the only reason dated to this Friday, with a visible hedging mechanism |
+| Sell-off-low retest | $43,900 | Strong dollar keeps rallies sold; sellers retest December's low | Runner-up — concrete level, but the dollar story fits any week and a retest fights expiry pinning |
+| Exact-low retest | $43,776 | Failed bounce returns price to December's closing low | Checkable, but copying the low to the dollar reads as overprecision, not a model |
+| Max-pain flat | $45,050 | Expiry gravity near spot, dollar caps rallies | Two reasons in one line — expiry plus dollar — so it hedges |
+| ETF outflows | $44,200 | Spot ETF outflows drain bids | No flow print in hand to ground it; an unsupported flow claim loses to a dated one |
+| Short squeeze | $46,300 | Strategy's bid plus crowded shorts squeeze price up | Fights the tape: down day, dollar above 106, and 500 BTC is a small bid |
+| Average-buy reclaim | $47,600 | Price reclaims Strategy's average buy | Needs a sharp reversal the Dec 15 tape does not support |
+| Oversold bounce | $45,800 | Oversold positioning lifts price off the lows | "Oversold" is a mood, not a mechanism |
+| Thin-liquidity drift | $44,600 | Thin holiday liquidity lets hedging drag price down | Dec 18 is expiry day, not yet the thin holiday stretch |
+| Breakdown | $42,900 | Losing December's low triggers stops | Needs a break catalyst the line does not name |
+
+Pairwise, the expiry pin beat the retest on dated specificity, beat max-pain flat on carrying a single reason, and beat every flow or squeeze story on having a mechanism a trader can verify on the day: hedging flows into settlement either pin the print near the strike or they visibly do not.
